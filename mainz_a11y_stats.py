@@ -15,7 +15,7 @@ import pandas as pd
 
 URL = os.environ.get(
     "A11YSCORE_PARQUET",
-    "https://sozialhelden-opendata.fra1.digitaloceanspaces.com/a11yscore/v1/latest/dimension-combination-metrics.parquet",
+    "https://opendata.accessibility.cloud/a11yscore/v1/latest/dimension-combination-metrics.parquet",
 )
 CITY_NAME = "Mainz"
 CITY_WIKIDATA_ID = "Q1720"  # Wikidata ID of Mainz
